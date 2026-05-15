@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>FloorFlow Architects</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      line-height:1.6;
+      color:#222;
+      background:#f8f9fa;
+    }
+
+    header{
+      background:#111827;
+      color:white;
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    header p{
+      max-width:900px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    nav{
+      position:sticky;
+      top:0;
+      background:white;
+      padding:15px;
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+      z-index:1000;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#111827;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:#15803d;
+    }
+
+    section{
+      padding:70px 20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    h2{
+      font-size:36px;
+      margin-bottom:25px;
+      color:#111827;
+    }
+
+    h3{
+      margin-top:25px;
+      margin-bottom:10px;
+      color:#1f2937;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      margin-bottom:20px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:25px;
+    }
+
+    .cta{
+      text-align:center;
+      margin-top:40px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#16a34a;
+      color:white;
+      padding:15px 28px;
+      border-radius:8px;
+      text-decoration:none;
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:30px 20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:34px;
+      }
+
+      nav{
+        flex-wrap:wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav aria-label="Primary navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#clients">Clients</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#connect">Connect</a>
+  </nav>
+
+  <header id="home">
+    <h1>FloorFlow Architects</h1>
+
+    <p>
+      Partnering MSME's for the Operational Excellence and Factory Designs
+    </p>
+
+    <div class="cta">
+      <a class="btn"
+         href="https://wa.me/919035753007?text=Hi%20I%20want%20to%20discuss%20manufacturing%20consulting"
+         target="_blank">
+         Connect on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="card">
+        <h2>What We Do</h2>
+        We help manufacturing and industrial MSMEs improve productivity,
+        reduce operational costs, optimize manpower, streamline shopfloor
+        movement, and implement practical digital transformation solutions.
+      </p>
+
+      <div class="grid">
+        <div class="card">Lean Manufacturing</div>
+        <div class="card">Production Optimization</div>
+        <div class="card">Warehouse Design</div>
+        <div class="card">Kaizen & 5S</div>
+        <div class="card">ERP & MES Alignment</div>
+        <div class="card">Digital Manufacturing</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+
+    <div class="card">
+      <p>
+        FloorFlow Architects is a manufacturing and operations consulting firm
+        focused on helping MSMEs improve operational efficiency through Lean
+        manufacturing and process optimization.
+      </p>
+
+      <br>
+
+      <p>
+        We specialize in identifying operational bottlenecks, eliminating
+        non-value-added activities, improving production flow, and implementing
+        scalable systems that enhance productivity and profitability.
+      </p>
+
+      <br>
+
+      <h3>Our Mission</h3>
+      <p>
+        To empower MSMEs with practical operational excellence solutions.
+      </p>
+
+      <h3>Our Vision</h3>
+      <p>
+        To become a trusted operational transformation partner for
+        manufacturing MSMEs across India.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Lean Manufacturing</h3>
+        <p>Eliminate waste and improve productivity.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gemba Walk & Process Mapping</h3>
+        <p>Identify bottlenecks and operational gaps.</p>
+      </div>
+
+      <div class="card">
+        <h3>5S & Kaizen</h3>
+        <p>Build organized and efficient shopfloors.</p>
+      </div>
+
+      <div class="card">
+        <h3>Throughput Optimization</h3>
+        <p>Reduce delays and improve cycle times.</p>
+      </div>
+
+      <div class="card">
+        <h3>Warehouse Optimization</h3>
+        <p>Improve inventory movement and storage systems.</p>
+      </div>
+
+      <div class="card">
+        <h3>ERP & MES Integration</h3>
+        <p>Improve visibility and process traceability.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="clients">
+    <h2>Clients</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Automotive Components</h3>
+        <p>Lean layout improvements for faster material flow.</p>
+      </div>
+      <div class="card">
+        <h3>Packaging & Assembly</h3>
+        <p>Operational audits that cut cycle time and waste.</p>
+      </div>
+      <div class="card">
+        <h3>Textile Manufacturing</h3>
+        <p>Shopfloor systems for better throughput and quality.</p>
+      </div>
+      <div class="card">
+        <h3>Metal Fabrication</h3>
+        <p>Optimized work cells and process sequencing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Client Testimonials</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <p>
+          “Operational visibility improved significantly.”
+        </p>
+      </div>
+
+      <div class="card">
+        <p>
+          “Strong shopfloor understanding and practical implementation.”
+        </p>
+      </div>
+
+      <div class="card">
+        <p>
+          “Excellent Lean implementation support.”
+        </p>
+      </div>
+
+      <div class="card">
+        <p>
+          “Result-oriented consulting with measurable improvements.”
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <section id="connect">
+    <h2>Connect With Us</h2>
+
+    <div class="card">
+
+      <p>
+        Whether you are facing production inefficiencies,
+        manpower costs, inventory losses, or scaling challenges,
+        FloorFlow Architects can help optimize your operations.
+      </p>
+      
+      <br>
+
+      <p><strong>Phone:</strong> 919035753007</p>
+      
+      <br>
+
+      <p><strong>Mail:</strong> connect@floorflowarchitects.in</p>
+
+      <br>
+
+      <p><strong>Location:</strong> Bangalore, India</p>
+
+      <br>
+
+      <div class="cta">
+        <a class="btn"
+           href="https://wa.me/919035753007?text=Hi%20I%20want%20to%20book%20a%20consultation"
+           target="_blank">
+           Book a Consultation
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 FloorFlow Architects — Business Management Consulting
+  </footer>
+
+</body>
+</html>
